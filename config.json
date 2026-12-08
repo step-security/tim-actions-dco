@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "node",
+  "upstream": {
+    "repository": "tim-actions/dco",
+    "synced_tag": "v1.1.0",
+    "synced_commit": "f2279e6e62d5a7d9115b0cb8e837b777b1b02e21",
+    "archived": false
+  }
+}
